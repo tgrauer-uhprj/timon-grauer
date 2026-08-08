@@ -28,3 +28,13 @@
   - Verified that the workbook uses formulas rather than hard-coded values in calculated cells.
   - Verified that sensitivity rows now use row-specific spot-rate references so each scenario recalculates independently.
   - Verified that the workbook includes a sensitivity chart and no #REF!, #VALUE!, #DIV/0!, or circular reference patterns were found in the formula set.
+
+## Stage 4 — Market Data and Population
+- Live-data retrieval prompt: "Retrieve current public market data for S0_in, R_USD, and R_FC as of the market close, document the source, URL, timestamp, and rationale, and populate the workbook with the resulting live inputs."
+- Workbook population prompt: "Update the named input cells only, keeping FC_AMT and T_DAYS at the assigned scenario values and retaining the scenario premium assumptions for PREM_PUT and PREM_CALL; do not replace formulas unless a structural defect is found."
+- Validation prompt: "Re-run the workbook checks for parity, forward proceeds, money-market hedge outputs, option outputs, sensitivity recalculation, chart updates, and the absence of #REF!, #VALUE!, #DIV/0!, and circular references."
+- FX Lab cross-check prompt: "Compare the workbook outputs against the FX Hedging Lab using the same live inputs and document any discrepancy, input-convention difference, or resolution."
+- Stage 4 outcomes:
+  - Populated the workbook with live ECB/FRED/ECB-data values for S0_in, R_USD, and R_FC and computed a CIP-implied forward of 1.1695786019 USD per EUR.
+  - Retained the scenario premiums and near-the-money strikes as explicit assumptions because live retail FX option premium data is not reliable for this exercise.
+  - Verified the workbook remains formula-driven and continues to support sensitivity and chart updates after the population step.
