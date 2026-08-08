@@ -19,3 +19,12 @@
   - expanded workbook architecture to describe each worksheet and the information flow clearly
   - added Stage 4 placeholder references so every market input is explicitly marked as indicative and replaceable
   - ensured the document uses named ranges only and avoids Excel cell references
+
+## Stage 3 — Build and Audit
+- Build prompt: "Build the Stage 2 workbook exactly according to the specification, including the required worksheets, named ranges, formulas, sensitivity analysis, chart, and validation checks."
+- Audit prompt: "Perform a Stage 3 audit of the workbook by verifying the required named ranges, confirming formula-only calculations, validating sensitivity recalculation behavior, confirming the chart updates, checking for error formulas, and documenting the audit findings in an analysis note."
+- Audit outcomes:
+  - Verified the required ten named ranges resolve to the Inputs sheet.
+  - Verified that the workbook uses formulas rather than hard-coded values in calculated cells.
+  - Verified that sensitivity rows now use row-specific spot-rate references so each scenario recalculates independently.
+  - Verified that the workbook includes a sensitivity chart and no #REF!, #VALUE!, #DIV/0!, or circular reference patterns were found in the formula set.
