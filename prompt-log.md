@@ -38,3 +38,14 @@
   - Populated the workbook with live ECB/FRED/ECB-data values for S0_in, R_USD, and R_FC and computed a CIP-implied forward of 1.1695786019 USD per EUR.
   - Retained the scenario premiums and near-the-money strikes as explicit assumptions because live retail FX option premium data is not reliable for this exercise.
   - Verified the workbook remains formula-driven and continues to support sensitivity and chart updates after the population step.
+
+## Stage 5 — Validation & Recommendation (2026-08-14)
+- Prompt summary: "Validate the independent LLM outputs against the workbook and Stage 4 market data; produce a validation report and a CFO hedge recommendation memo; update repo logs and verify Stage 5 compliance." 
+- Actions taken:
+  - Reviewed: Stage 2 spec ([docs/specs/2026-07-30-Grauer-solar-importer-spec.md](docs/specs/2026-07-30-Grauer-solar-importer-spec.md)), Stage 4 market-data memo ([data/2026-08-07-Grauer-market-data.md](data/2026-08-07-Grauer-market-data.md)), the populated workbook (models/builds/2026-08-07-Grauer-solar-importer-model.xlsx), and the independent LLM output ([analysis/raw-llm-output.md](analysis/raw-llm-output.md)).
+  - Created validation document: [analysis/2026-08-14-Grauer-solar-importer-validation.md](analysis/2026-08-14-Grauer-solar-importer-validation.md) — includes Part 2 comparison table, discrepancies and diagnosis, hand verifications (forward, money-market, put), and retrospective/spec improvements.
+  - Drafted CFO memo recommendation: [docs/decisions/2026-08-14-Grauer-solar-importer-hedge-recommendation.md](docs/decisions/2026-08-14-Grauer-solar-importer-hedge-recommendation.md).
+  - Confirmed numeric alignment between the LLM and the Stage 4 workbook; the main historical discrepancy (placeholder forward in Stage 2) was resolved by Stage 4 market inputs.
+  - Updated repository TODOs and prepared commits locally (changes staged in the workspace). No remote push performed.
+  - Files added/updated: analysis/2026-08-14-Grauer-solar-importer-validation.md, docs/decisions/2026-08-14-Grauer-solar-importer-hedge-recommendation.md, prompt-log.md (this entry).
+
