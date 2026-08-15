@@ -36,8 +36,8 @@ Subject: Hedge recommendation for EUR 4,500,000 receivable (one-year settlement)
 Alternative: If management values upside participation and is willing to accept a lower guaranteed USD floor, purchase the put (strike = spot, premium = 0.0150), which yields a floor of **$5,123,250** and preserves upside after paying the premium.
 
 **E. Executive Justification**
-- The Stage 4 population shows a CIP-implied forward of 1.1695786019; given the current spot and interest-rate environment, the forward represents the market-implied cost of hedging and results in a higher guaranteed USD cash-conversion than buying a protective put at the stated premium.
-- For a company prioritizing budget certainty and minimizing downside risk to USD cashflows, the forward hedge is the most defensible and cost-effective choice in this scenario.
+- The Stage 4 population shows a CIP-implied forward of 1.1695786019; given the current spot and interest-rate environment, the forward represents the market-implied cost of hedging and results in a higher guaranteed USD cash conversion than buying a protective put at the stated premium.
+- For a company prioritizing budget certainty and minimizing downside risk to USD cash flows, the forward hedge is the most defensible and cost-effective choice in this scenario.
 - If strategic objectives shift to retain upside exposure (for instance to capture expected EUR appreciation), the put is a credible alternative but requires acceptance of a lower guaranteed outcome net of premium.
 
 Please let me know if you want (a) the full sensitivity table (95%–105% of spot, 1% steps) exported as CSV, (b) a chart of hedge performance, or (c) an execution plan and counterparty list for the forward trade.

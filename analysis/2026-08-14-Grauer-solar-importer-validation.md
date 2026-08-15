@@ -119,4 +119,5 @@ This matches the LLM numeric result and the workbook reported value (hand-checke
 **Conclusion / next steps**
 
 - The LLM's Stage 5 Part 1 output aligns with the workbook (Stage 4 population) and the Stage 2 formulas after accounting for Stage 4 live inputs. Numbers checked: forward, money-market, and put outcomes — all confirmed.
-- I will now prepare the CFO memo recommendation (docs/decisions/2026-08-14-Grauer-solar-importer-hedge-recommendation.md) and append this Stage 5 action to `prompt-log.md`.
+- The LLM's Stage 5 Part 1 output aligns with the workbook (Stage 4 population) and the Stage 2 formulas after accounting for Stage 4 live inputs. Numbers checked: forward, money-market, and put outcomes — all confirmed.
+- Prepared the CFO memo recommendation ([docs/decisions/2026-08-14-Grauer-solar-importer-hedge-recommendation.md](docs/decisions/2026-08-14-Grauer-solar-importer-hedge-recommendation.md)) and appended this Stage 5 action to `prompt-log.md`.
